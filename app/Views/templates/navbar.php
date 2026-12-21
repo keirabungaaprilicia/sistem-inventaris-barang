@@ -1,14 +1,24 @@
-<nav class="navbar navbar-expand-lg navbar-dark"
-     style="background:#172b4d; padding:15px 25px;">
 
-    <div class="container-fluid">
-        <a class="navbar-brand fw-bold" href="<?= base_url('dashboard') ?>">
-            INVENTORY SYSTEM
-        </a>
+<?php
+$halaman = [
+    'Dashboard' => 'Ringkasan informasi inventaris barang perusahaan.',
+    'Data Karyawan' => 'Kelola informasi karyawan yang terdaftar dalam perusahaan.',
+    'Kategori Barang' => 'Kelola kategori barang inventaris perusahaan.',
+    'Data Barang' => 'Kelola informasi barang dan kondisi inventaris perusahaan.',
+    'Peminjaman' => 'Kelola data peminjaman barang oleh karyawan.',
+    'Riwayat Barang' => 'Lihat riwayat peminjaman dan pengembalian barang.'
+];
 
-        <div class="ms-auto text-white">
-            Sistem Informasi Inventaris Barang
-        </div>
+$judul = $title ?? 'Dashboard';
+?>
+
+<nav class="top-navbar">
+    <div>
+        <h5 class="navbar-title mb-1">
+            <?= esc($judul) ?>
+        </h5>
+        <small class="navbar-subtitle">
+            <?= esc($halaman[$judul] ?? 'Kelola informasi inventaris perusahaan.') ?>
+        </small>
     </div>
-
 </nav>

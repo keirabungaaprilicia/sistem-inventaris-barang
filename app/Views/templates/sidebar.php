@@ -1,36 +1,59 @@
+
 <aside class="sidebar">
+
+    <!-- Brand -->
     <div class="brand">
+        <i class="bi bi-box-seam me-2"></i>
         INVENTORY SYSTEM
-        <small>Sistem Informasi Inventaris Barang</small>
     </div>
 
+    <!-- Menu -->
     <div class="menu-title">MENU UTAMA</div>
 
-    <nav class="nav nav-pills flex-column">
+    <ul class="nav flex-column">
 
-        <a href="<?= base_url('dashboard') ?>" class="nav-link">
-            <i class="bi bi-grid me-2"></i> Dashboard
-        </a>
+        <li class="nav-item">
+            <a href="<?= base_url('dashboard') ?>" class="nav-link">
+                <i class="bi bi-speedometer2 me-2"></i>
+                Dashboard
+            </a>
+        </li>
 
-        <a href="<?= base_url('karyawan') ?>" class="nav-link">
-            <i class="bi bi-people me-2"></i> Data Karyawan
-        </a>
+        <li class="nav-item">
+            <a href="<?= base_url('karyawan') ?>" class="nav-link">
+                <i class="bi bi-people me-2"></i>
+                Data Karyawan
+            </a>
+        </li>
 
-<a href="<?= base_url('kategori_barang') ?>" class="nav-link">
-    <i class="bi bi-tags me-2"></i> Kategori Barang
-</a>
+        <li class="nav-item">
+            <a href="<?= base_url('kategori_barang') ?>" class="nav-link">
+                <i class="bi bi-grid me-2"></i>
+                Kategori Barang
+            </a>
+        </li>
 
-        <a href="<?= base_url('barang') ?>" class="nav-link">
-            <i class="bi bi-box-seam me-2"></i> Data Barang
-        </a>
+        <li class="nav-item">
+            <a href="<?= base_url('barang') ?>" class="nav-link">
+                <i class="bi bi-box-seam me-2"></i>
+                Data Barang
+            </a>
+        </li>
 
-        <a href="<?= base_url('peminjaman') ?>" class="nav-link">
-            <i class="bi bi-clipboard-check me-2"></i> Peminjaman
-        </a>
+        <li class="nav-item">
+            <a href="<?= base_url('peminjaman') ?>" class="nav-link">
+                <i class="bi bi-arrow-left-right me-2"></i>
+                Peminjaman
+            </a>
+        </li>
 
-        <a href="<?= base_url('riwayat-barang') ?>" class="nav-link">
-            <i class="bi bi-clock-history me-2"></i> Riwayat Barang
-        </a>
+        <li class="nav-item">
+            <a href="<?= base_url('riwayat_barang') ?>" class="nav-link">
+                <i class="bi bi-clock-history me-2"></i>
+                Riwayat Barang
+            </a>
+        </li>
 
-    </nav>
+    </ul>
+
 </aside>
