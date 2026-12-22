@@ -42,7 +42,7 @@ $routes->group('barang', function ($routes) {
 
 // PEMINJAMAN
 $routes->group('peminjaman', function ($routes) {
-    $routes->get('/', 'Peminjaman::index');
+    $routes->get('/', 'peminjaman::index');
     $routes->get('create', 'Peminjaman::create');
     $routes->post('store', 'Peminjaman::store');
     $routes->get('edit/(:num)', 'Peminjaman::edit/$1');
